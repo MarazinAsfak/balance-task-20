@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      // now here complete understand the switch condition
+      //   let role = "Admin";
+
+      //   switch (role) {
+      //     case "Admin":
+      //       console.log("Allowed for full access!");
+      //       break;
+
+      //     case "User":
+      //       console.log("Allowed for only read!");
+      //       break;
+
+      //     default:
+      //       console.log("invalid Access Allowed");
+      //   }
+
+      // next based on the if condition based
+      //   let marks = 60;
+      //   switch (true) {
+      //     case marks >= 75:
+      //       console.log("Student Exallent for the exam!");
+      //       break;
+      //     case marks >= 60:
+      //       console.log("Student just pass for the exam!");
+      //       break;
+      //     case mark >= 45:
+      //       console.log("Student Average pass!");
+      //       break;
+      //     default:
+      //       console.log("the Student fail");
+      //   }
+
+      // console.log('--------now here start the Question---------');
+
+      // console.log("====================================");
+
+      // console.log("        BOOKING TRAIN TICKET        ");
+
+      // console.log("====================================");
+
+      // // // here start the task now without any distractions
+
+      // let passengerName = "Asfak";
+      // let passengerAge = 4;
+      // let trainTicketPrice = 1000;
+      // let discountPrice; //first declare
+      // let travelCustomDate = "2026-12-13";
+      // let trainName = "Heavey-express";
+      // let tainSeats = 100;
+      // let PessagerBookedSeat = 12;
+
+      // let balanceSeat = tainSeats - PessagerBookedSeat;
+
+      // if (passengerAge < 5) {
+      //   discountPrice = 0;
+      //   console.log("=============== Pessanger details ===========");
+      //   console.log(`Passenger Name : ${passengerName}..!`);
+      //   console.log(
+      //     `Pessager Age : ${passengerAge} : if the Passenger Age is 5 Below Travel Free`,
+      //   );
+      //   console.log(`Passenger Ticket Price : ${discountPrice} /= > Free..!`);
+      //   console.log(`travelCurrentDate : ${travelCustomDate}`);
+      //   console.log(
+      //     `The seats was Book by the Pessnger : ${PessagerBookedSeat} /- & Balance Seats ${balanceSeat}/= & Total Seats ${tainSeats} /-`,
+      //   );
+      //   console.log("Thank you For your booking : Happy to joy..!");
+      // } else if (passengerAge >= 5 && passengerAge < 12) {
+      //   console.log("=============== Pessanger details ===========");
+      //   discountPrice = trainTicketPrice / 2;
+      //   console.log(`Passenger Name : ${passengerName}..!`);
+      //   console.log(`Pessager Age : ${passengerAge}`);
+      //   console.log(
+      //     `Passenger Ticket Price : ${discountPrice} > if the Passenger Age is 12 Below to 5 Above Half paymet/-`,
+      //   );
+      //   console.log(`travelCurrentDate : ${travelCustomDate}/-`);
+      //   console.log(
+      //     `The seats was Book by the Pessnger : ${PessagerBookedSeat} /- & Balance Seats ${balanceSeat}/= & Total Seats ${tainSeats} /-`,
+      //   );
+      //   console.log("Thank you For your booking : Happy to joy..!");
+      // } else if (passengerAge >= 12) {
+      //   console.log("=============== Pessanger details ===========");
+      //   console.log(`Passenger Name : ${passengerName}..!`);
+      //   console.log(`Pessager Age : ${passengerAge}`);
+      //   console.log(`Passenger Ticket Price : ${trainTicketPrice}/-`);
+      //   console.log(`travelCurrentDate : ${travelCustomDate}/-`);
+      //   console.log(
+      //     `The seats was Book by the Pessnger : ${PessagerBookedSeat} /- & Balance Seats ${balanceSeat}/= & Total Seats ${tainSeats} /-`,
+      //   );
+      //   console.log("Thank you For your booking : Happy to joy..!");
+      // }
+
+      // Water Supply Billing System
+
+      console.log("====================================");
+
+      console.log("       WATTER BILLING SYSTEM     ")
+
+      console.log("====================================");
+
+      let waterUsage = 8;
+      let totalBill = 0;
+
+
+      if(waterUsage <=0){
+         console.log("Invalid Water Usage...!");
+      }
+        else if(waterUsage <= 10){
+          totalBill = waterUsage *20 
+        }
+        else if(waterUsage <= 20){
+          totalBill = (10 * 20) +((waterUsage - 10) *30);
+        }
+        else if(waterUsage <= 40){
+            totalBill = (10 * 20) + (10 * 30) + ((waterUsage - 20) * 40);
+        }
+      else if(waterUsage >= 40){
+         totalBill = (10 * 20) + (10 * 30) + (20*40) + ((waterUsage - 40) * 50);
+      }
+      if (waterUsage > 0){
+          console.log(`Water Usage : ${waterUsage} Units`); 
+           console.log(`Total Water Bill : ${totalBill} /-`);
+        }
+      //  i want to research more about this 
+
+     
+
+        
+
+
+
+
+
+      // console.log("====================================");
+
+      // console.log("       Car Parking Management     ")
+
+      // console.log("====================================");
+
+      //  Humans entered value
+      // let parkingHours =2;
+      // let parckingPerHourCharge = 50;
+
+      // just these are pending
+
+      // 5. Restaurant Table Reservation
+
+      // console.log("====================================");
+
+      // console.log("     Restaurant Table Reservation  ");
+
+      // console.log("====================================");
+
+      // let peopleCount = 4;
+      // let restaurantWorkingHour = 3;
+      // let restaurantTableAvailable = true;
+
+      // if (peopleCount >= 1 && peopleCount <= 2 && restaurantTableAvailable == true && restaurantWorkingHour <= 20) {
+      //   console.log("=============================");
+      //   console.log(`Customber Count :- ${peopleCount}`);
+      //   console.log(`Restaurant Table Available ?:- ${restaurantTableAvailable}`);
+      //   console.log(`Reserve for Small table..!`);
+      // } else if 
+      // ( peopleCount >= 3 && peopleCount <= 5 && restaurantTableAvailable == true && restaurantWorkingHour <= 20) 
+      //   {
+      //   console.log("=============================");
+      //   console.log(`Customber Count :- ${peopleCount}`);
+      //   console.log(`Restaurant Table Available ?:- ${restaurantTableAvailable}`);
+      //   console.log(`Reserve for Medium table..!`);
+      // } 
+      // else if (peopleCount >= 6 && peopleCount <= 10 && restaurantTableAvailable == true && restaurantWorkingHour <= 20) {
+      //   console.log("=============================");
+      //   console.log(`Customber Count :- ${peopleCount}`);
+      //   console.log(`Restaurant Table Available ?:- ${restaurantTableAvailable}`);
+      //   console.log(`Reserve for Large table..!`);
+      // } 
+      // else if 
+      // (peopleCount > 10 && restaurantTableAvailable == true &&  restaurantWorkingHour <= 22 ) {
+      //   console.log("=============================");
+      //   console.log(`Customber Count :- ${peopleCount}`);
+      //   console.log(`Restaurant Table Available ?:- ${restaurantTableAvailable}`);
+      //    console.log(`Reserve for Group reservation..!`);
+      //   }
+
+      // console.log("====================================");
+
+      // console.log("     Vehicle Service Center  ");
+
+      // console.log("====================================");
+
+      //  let vehicleType = "Car";
+      //  let basicService;
+      //  let engineProblem =3000;
+      //  let spareParts = 2000;
+
+      // if(vehicleType === "Car"){
+      //   basicService= 5000;
+      // }
+
+      // just pennding this quetion
+
+      // 07 Library Book Borrowing System
+      // let isStudentMembership =true;
+      // pendding
+
+      //08 Vehicle Insurance Renewal
+      // let vehicleAge =10;
+      // let  previousAccident =15;
+      // let  noClaimBonus =10;
+      // let  documentHaveExpired = true;
+
+      // let basePremium;
+
+      // if(documentHaveExpired == true){
+      //   if(vehicleAge <=5) {
+      //     basePremium = 10000;
+      //     console.log("vehucale Documents are have for this vehicale");
+      //     console.log(`base Premium Price is ${basePremium}`)
+      //   }
+      //   else if(vehicleAge <=5 && vehicleAge <=10){
+      //     basePremium =15000;
+      //     console.log("vehucale Documents are have for this vehicale")
+      //     console.log(`base Premium Price is ${basePremium}`)
+      //   }
+      //   else if(vehicleAge >=10){
+      //     basePremium =20000;
+      //     console.log("vehucale Document are have for this vehicale");
+      //     console.log(`base Premium Price is ${basePremium} /=`)
+      //   }
+      // }
+      // else{
+      //   console.log("Rejected...!");
+      // }
+
+      // just i tried for this question
+
+      // 09.gym membership Management
+      // let plans = 25000;
+      // let personalTrainer;
+      // let facilityCosts = 1000;
+
+      // let finalCostWithOutTrainer =  plans + facilityCosts;
+      // let finalCostWithTrainer = plans + facilityCosts + personalTrainer;
+
+      // let
+
+
+
+        // 10 Warehouse Product Dispatch
+        // let totalProductStock = 100;
+        // let BoughtProduct = 12;
+        // let balanceProductStock =  totalProductStock - BoughtProduct;
+
+        // let deliveryAddress = "Chennai Gandthi Street";
+
+        // let productCompleted = true;
+
+      console.log("====================================");
+
+      console.log("     job  Recruitment System  ");
+
+      console.log("====================================");
+
+
+        // 11 job  Recruitment System
+        let candidateAge =21;
+        let completedDegree = true;
+        let candidateExperience = 4;
+        let communitactionScore = 100;
+        let technicalScore=90;
+        let completeInterview = true;
+        let hrApproval =true;
+
+
+
+        if(candidateAge >=21 && candidateAge < 35){
+          if(completedDegree == true){
+            if(candidateExperience >=2){
+              if(technicalScore >=70){
+                 if(communitactionScore >= 60){
+                  if(completeInterview == true){
+                    if(hrApproval == true){
+                      console.log("======== Job output ============");
+                      console.log(`Your age also Perfect : ${candidateAge}`);
+                      console.log(`Your degree also okay : you have a degree`);
+                      console.log(`Your Experince also good : You have : ${candidateExperience} Years..!`);
+                      console.log(`Your Communication Score Also good : You have ${communitactionScore}..!`);
+                      console.log(`Your Technical Score Also good : You have ${technicalScore}..!`);
+                      console.log(`You completed the Interview Also good : Pass..!`);
+                      console.log('HR Approval Also granted..! & you can join the job!');
+                      console.log('================================');
+                    }
+                  }
+                  else {
+                    console.log("you didn't complete the interview..!")
+                  }
+                 }
+                 else{
+                  console.log("you haven't enough Communication Skill...!");
+                 }
+              }
+              else{
+               console.log("You haven't enough for technical score for this job...!");
+              }
+            }
+            else{
+              console.log("you haven't enough Exerince for this job..!");
+            }
+          }
+          else {
+            console.log("you're rejected because you have no Degree..! better luck next time...!");
+          }
+        }
+        else{
+          console.log("============= Report ============")
+          console.log("you're rejected because your age not mutch..!");
+        }
+
+
+        // 12 Event Ticket Management
+        // just pending this
+
+
+        // i know this condition will come with if and else if condition 
+        // Traffic Signal Control System and i just try with switch condition 
+
+         let inputColor = "red";
+         console.log("=========== Trafic control System ==============")
+         switch(inputColor){
+          case "green":
+          console.log("You can move...!");
+          break;
+         case "Yellow":
+          console.log("You Can Prepare to stop...!");
+          break;
+
+          case "red":
+            console.log("Stop You naver Move...!");
+            break;
+         }
+        console.log("====================================");
+
+
+
+        // here just pendding the 14 Agricultural Crop Selling System
+
+
+        //  15 School Transport Management it will come with nested if condition
+         let studentName = "Asfak";
+         let studentAdmission = false;
+         let pickupLocation = true;
+         let selectedRoute ="Available";
+         let busSeat = true;
+         let monthlyTransportFee = "paid";
+         let pickupPoint = "kandy";
+
+
+         if(studentAdmission == true){
+
+          if(pickupLocation == true){
+            if(selectedRoute === "Available"){
+              if(busSeat == true){
+                if(monthlyTransportFee === "paid"){
+                  if(pickupPoint == "kandy"){
+                    console.log("=================================");
+                    console.log(`Student name : ${studentName}`);
+                    console.log(`Student Adminssion is : Valid..!`);
+                    console.log(`Student Pickup Location Also : Valid..!`);
+                    console.log(`Student Bus Route Also : ${selectedRoute}`);
+                    console.log(`The Seat is Available for the student..!`);
+                    console.log(`Student Paid`);
+                    console.log(`Stident Pickup Location : ${pickupPoint}`);
+                  }
+                  else{
+                    console.log(`Student Name :${studentName}`)
+                    console.log("The student route is not Clear!")
+                  }
+                }
+                else{
+                  console.log(`Student Name :${studentName}`)
+                  console.log("The monthly Payment is not paid by the Student...!");
+                }
+              }
+              else{
+                console.log(`Student Name :${studentName}`)
+                console.log("Seat is Unavailable..!  for Student!");
+              }
+            }
+            else{
+              console.log(`Student Name :${studentName}`)
+              console.log("Student selected route is Unavailable..!");
+            }
+          }
+          else{
+            console.log(`Student Name :${studentName}`)
+            console.log("Student pickup location is not valid..!");
+          }
+         }
+         else {
+          console.log(`Student Name : ${studentName}`)
+          console.log("You're rejected becasue student admission Failed..!");
+         }
+
+
+        //  16 . Electricity Power Failure Management  just pendding this question
+         
+
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+  </body>
+</html>
